@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import {
   ArrowDown,
   ArrowRight,
@@ -14,6 +14,8 @@ import {
   Sun,
   X,
 } from 'lucide-react'
+import GuideArticle from './GuideArticle.jsx'
+import { longGuides } from './guides.js'
 
 const categories = ['All guides', 'Vegetables', 'Flowers', 'Herbs', 'Small spaces']
 
@@ -73,6 +75,7 @@ function App() {
   const [activeCategory, setActiveCategory] = useState('All guides')
   const [searchOpen, setSearchOpen] = useState(false)
   const [searchTerm, setSearchTerm] = useState('')
+  const [selectedGuide, setSelectedGuide] = useState(null)
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
   const [email, setEmail] = useState('')
   const [subscribed, setSubscribed] = useState(false)
@@ -89,6 +92,12 @@ function App() {
     })
   }, [activeCategory, searchTerm])
 
+  useEffect(() => {
+    if (selectedGuide) {
+      document.getElementById('full-guide')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    }
+  }, [selectedGuide])
+
   function handleSubscribe(event) {
     event.preventDefault()
     if (email.trim()) setSubscribed(true)
@@ -97,6 +106,7 @@ function App() {
   function selectCategory(category) {
     setActiveCategory(category)
     setSearchTerm('')
+    setSelectedGuide(longGuides[category] ?? null)
     document.getElementById('guides')?.scrollIntoView({ behavior: 'smooth' })
   }
 
@@ -178,6 +188,7 @@ function App() {
                 onChange={(event) => {
                   setSearchTerm(event.target.value)
                   setActiveCategory('All guides')
+                  setSelectedGuide(null)
                 }}
               />
               <span className="hidden whitespace-nowrap text-[10px] text-[#8d9689] sm:block">Search our guides</span>
@@ -293,6 +304,7 @@ function App() {
                 onClick={() => {
                   setActiveCategory(category)
                   setSearchTerm('')
+                  setSelectedGuide(longGuides[category] ?? null)
                 }}
                 className={`whitespace-nowrap rounded-full px-4 py-2.5 text-[11px] font-semibold transition ${
                   activeCategory === category
@@ -307,9 +319,9 @@ function App() {
 
           {visibleArticles.length ? (
             <div className="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-              {visibleArticles.map((article) => (
-                <article key={article.title} className="group min-w-0">
-                  <a href="#newsletter" className="block">
+              {visibleArticles.map((article) => {
+                const cardContent = (
+                  <>
                     <div className="relative aspect-[1.24/1] overflow-hidden rounded-[4px] bg-[#e8e9df]">
                       <img className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.04]" src={article.image} alt={article.imageAlt} />
                       <span className="absolute left-3 top-3 rounded-full bg-[#f8f7f1]/95 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[0.1em] text-[#456046]">{article.category}</span>
@@ -321,9 +333,24 @@ function App() {
                       <h3 className="mt-2.5 font-display text-[21px] leading-[1.2] tracking-[-0.025em] text-[#2d4032] transition group-hover:text-[#66815e]">{article.title}</h3>
                       <p className="mt-2 text-[11px] leading-[1.7] text-[#7a8278]">{article.description}</p>
                     </div>
-                  </a>
-                </article>
-              ))}
+                  </>
+                )
+                return (
+                  <article key={article.title} className="group min-w-0">
+                    {longGuides[article.category] ? (
+                      <button
+                        className="block w-full text-left"
+                        onClick={() => setSelectedGuide(longGuides[article.category])}
+                        aria-label={`Read full guide: ${article.title}`}
+                      >
+                        {cardContent}
+                      </button>
+                    ) : (
+                      <a href="#newsletter" className="block">{cardContent}</a>
+                    )}
+                  </article>
+                )
+              })}
             </div>
           ) : (
             <div className="mt-7 rounded-md border border-dashed border-[#d8dccf] px-6 py-14 text-center">
@@ -331,6 +358,14 @@ function App() {
               <p className="mt-2 text-sm text-[#7a8278]">Try another search or choose a different topic.</p>
               <button className="mt-4 text-xs font-semibold text-[#456046] underline underline-offset-4" onClick={() => { setSearchTerm(''); setActiveCategory('All guides') }}>Show all guides</button>
             </div>
+          )}
+
+          {selectedGuide && (
+            <GuideArticle
+              guide={selectedGuide}
+              region={region}
+              onClose={() => setSelectedGuide(null)}
+            />
           )}
         </section>
 
