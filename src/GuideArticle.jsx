@@ -12,13 +12,25 @@ function GuideArticle({ guide, region, onClose }) {
   const wordCount = countWords(guide)
   const regionName = region === 'US' ? 'United States' : 'United Kingdom'
   const secondImage =
-    guide.category === 'Vegetables'
+    guide.secondaryImage ||
+    (guide.category === 'Vegetables'
       ? 'https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=1400&q=85'
-      : 'https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=1400&q=85'
+      : 'https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=1400&q=85')
   const secondImageAlt =
-    guide.category === 'Vegetables'
+    guide.secondaryImageAlt ||
+    (guide.category === 'Vegetables'
       ? 'Healthy green tomato plants growing in a garden'
-      : 'A close view of green foliage in a flower garden'
+      : 'A close view of green foliage in a flower garden')
+  const thirdImage =
+    guide.tertiaryImage ||
+    (guide.category === 'Vegetables'
+      ? 'https://images.unsplash.com/photo-1561136594-7f68413baa99?auto=format&fit=crop&w=1400&q=85'
+      : 'https://images.unsplash.com/photo-1529313780224-1a12b68c0d8a?auto=format&fit=crop&w=1400&q=85')
+  const thirdImageAlt =
+    guide.tertiaryImageAlt ||
+    (guide.category === 'Vegetables'
+      ? 'Fresh tomatoes ready to harvest'
+      : 'Colourful cut flowers arranged in a garden')
 
   return (
     <article id="full-guide" className="long-guide mt-12 overflow-hidden rounded-md border border-[#e2e4d9] bg-white" aria-labelledby="full-guide-title">
@@ -58,6 +70,12 @@ function GuideArticle({ guide, region, onClose }) {
                 <figure className="my-9">
                   <img className="max-h-[390px] w-full rounded-[3px] object-cover" src={secondImage} alt={secondImageAlt} loading="lazy" />
                   <figcaption className="mt-2 text-[10px] text-[#8b9388]">A little regular care makes a big difference through the growing season.</figcaption>
+                </figure>
+              )}
+              {index === 11 && (
+                <figure className="my-9">
+                  <img className="max-h-[390px] w-full rounded-[3px] object-cover" src={thirdImage} alt={thirdImageAlt} loading="lazy" />
+                  <figcaption className="mt-2 text-[10px] text-[#8b9388]">Small, steady actions help turn a growing space into a productive garden.</figcaption>
                 </figure>
               )}
             </div>

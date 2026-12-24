@@ -240,4 +240,271 @@ export const longGuides = {
       },
     ],
   },
+  Herbs: {
+    title: 'The kitchen herbs you can grow anywhere',
+    category: 'Herbs',
+    readTime: '12 min read',
+    image:
+      'https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=1600&q=90',
+    imageAlt: 'Fresh kitchen herbs ready to pick and cook',
+    secondaryImage:
+      'https://images.unsplash.com/photo-1618375569909-3c8616cf7733?auto=format&fit=crop&w=1400&q=85',
+    secondaryImageAlt: 'A small collection of fresh herbs growing in pots',
+    tertiaryImage:
+      'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1400&q=85',
+    tertiaryImageAlt: 'Fresh herbs arranged on a kitchen worktop',
+    intro:
+      'A few pots of fresh herbs can make everyday cooking feel special, and many useful varieties are easy to grow in a garden, on a balcony, or beside a bright kitchen window. The trick is not to treat every herb alike: Mediterranean woody herbs prefer sun and sharp drainage, while leafy herbs such as parsley and coriander like more even moisture. Start with a handful you use often, give each plant the conditions it prefers, and harvest little and often. This guide covers practical choices for growers across the US and UK.',
+    sections: [
+      {
+        heading: '1. Start with herbs you genuinely use',
+        paragraphs: [
+          'The best first herb garden is one that finds its way into meals. If you make pasta, try basil, parsley, and oregano. For soups and roasted vegetables, chives, thyme, and sage are useful. If you cook with fresh salsa, coriander, also called cilantro in the US, can be rewarding. There is no need to grow every herb in a seed catalogue. Two healthy plants that you harvest are more useful than ten neglected pots.',
+          'Think about how you cook and how much space is available. Some herbs are perennial in suitable climates and return each year, while others are short-lived or sensitive to frost. Basil is usually grown as a warm-season annual; rosemary can become a substantial shrub in mild areas; mint spreads quickly and is best contained. Check mature size and local hardiness before buying. A small label with the common name and variety helps you remember what is growing and how it should be treated.',
+        ],
+      },
+      {
+        heading: '2. Match the plant to its light',
+        paragraphs: [
+          'Most culinary herbs grow best with several hours of direct sun. A bright outdoor position with six or more hours is a good starting point for basil, thyme, oregano, rosemary, and sage. Parsley and mint tolerate some partial shade, particularly where summers are hot. A sunny windowsill can work for compact herbs, but glass filters some light and indoor winter days may be dim. If indoor stems stretch and lean, move them to a brighter window or consider a small grow light.',
+          'Observe your spot through the day before arranging pots. A balcony that looks sunny at lunchtime may be shaded in the morning, and a south-facing wall can become very hot in summer. Turn pots occasionally if growth leans toward one direction. In hot US climates, afternoon shade can protect tender leaves from scorching. In a cool or cloudy UK garden, use the sunniest sheltered area available. Light influences flavour and growth, so relocating a pot is often a better first fix than adding fertiliser.',
+        ],
+      },
+      {
+        heading: '3. Choose pots and soil that drain well',
+        paragraphs: [
+          'Every container needs drainage holes. Without them, water collects around roots and can cause rot even when the surface looks dry. Use a quality potting mix intended for containers rather than dense garden soil, which may compact and stay saturated. A pot only a little wider than the plant can be easier to manage than an enormous container, but allow enough depth for roots and room for growth. Larger pots dry more slowly, a useful advantage during warm weather.',
+          'Different herbs prefer different moisture levels, so separate them by habit when possible. Rosemary, thyme, oregano, and sage do well in freely draining mix and should not sit in a saucer of water. Parsley and basil like more consistent moisture, though they still need drainage. Mint is thirsty and vigorous; give it its own pot. Group containers with similar needs together so watering is simple. If using a decorative pot without holes, keep the herb in a draining nursery pot that can be lifted out.',
+        ],
+      },
+      {
+        heading: '4. Sow seeds or buy young plants',
+        paragraphs: [
+          'Seed is an inexpensive way to grow annual herbs and a satisfying way to raise a lot of plants. Follow the packet for sowing depth and temperature, since some seeds need light and others germinate best when covered. Use fresh seed-starting mix, keep it moist but not waterlogged, and provide bright light as soon as seedlings appear. Thin crowded seedlings so the strongest have room. A label prevents the common mystery-pot problem when several herbs are started at once.',
+          'Buying a small plant is a practical shortcut for slower or more demanding herbs, including rosemary and sage. Supermarket herb pots can be divided carefully, but they are often crowded and may be stressed from indoor growing. If dividing one, water it first, ease the root ball apart into a few smaller clumps, and pot them into fresh mix. Keep newly divided plants in bright shade for a short settling-in period. Whether started from seed or bought, avoid moving a tender herb outdoors before nights are mild.',
+        ],
+      },
+      {
+        heading: '5. Grow basil in warmth and steady moisture',
+        paragraphs: [
+          'Basil loves warmth and bright light. Sow seeds indoors in spring or buy a young plant, then wait until frost danger has passed and nights are consistently mild before moving it outside. In the US, the date depends on local frost patterns, not just the USDA hardiness zone. In the UK, basil usually does best in a warm greenhouse, sheltered patio, or sunny indoor position after late spring. Cold soil can pause growth, so do not rush a planting date simply because a calendar says spring.',
+          'Keep basil evenly moist, but let excess water drain away. Pinch the growing tip above a pair of leaves once the plant is established; this encourages branching and gives you leaves to use. Remove flower spikes as they appear if you want continued leafy growth. If you enjoy the flowers, allow some to bloom for pollinators and collect seed later. Avoid stripping the plant bare in one harvest. Regular small pinches help basil stay bushy and productive for longer.',
+        ],
+      },
+      {
+        heading: '6. Give parsley and coriander a cool start',
+        paragraphs: [
+          'Parsley is slow to germinate, so patience helps. Soak seed briefly if the packet recommends it, then sow into a pot or bed and keep the surface from drying while seedlings emerge. It can tolerate some shade and cool conditions once established. Coriander, known as cilantro in the US, often bolts quickly in hot weather. Sow it directly where it will grow or use a deep pot, and make small repeat sowings rather than expecting one plant to provide leaves all season.',
+          'For leafy harvests, keep soil moisture fairly steady and pick outer leaves rather than cutting every stem at once. Coriander bolts more readily when hot, dry, or crowded; a cooler, lightly shaded position and frequent small sowings can extend the leaf harvest. Once either plant flowers, leaves may taste stronger or different. The flowers can attract beneficial insects, and the seeds are useful in cooking. Let a few stems mature if you enjoy coriander seed, then collect them when dry.',
+        ],
+      },
+      {
+        heading: '7. Grow chives for easy, repeat harvests',
+        paragraphs: [
+          'Chives are a forgiving perennial herb that returns in many climates. They grow in a sunny bed or container with ordinary well-drained soil and moderate moisture. Sow seeds or plant a small clump in spring, leaving enough space for it to widen over time. Their purple flowers are edible and attractive to pollinators, so you can leave some blooms and cut others for the kitchen. In cold regions the top growth may die back, then reappear when spring returns.',
+          'Snip leaves a little above the base rather than cutting the whole plant to the soil every time. Regular trimming keeps a clump fresh and encourages new leaves. Divide congested plants every few years by lifting the clump and separating it into smaller sections with roots attached. Replant divisions promptly and water them in. Chives can be useful at the edge of a vegetable bed, but do not assume they repel pests; treat them as a productive companion plant, not a guaranteed pest-control method.',
+        ],
+      },
+      {
+        heading: '8. Keep mint in its own container',
+        paragraphs: [
+          'Mint is vigorous because it spreads by underground runners. A single plant can travel through a bed and appear far from its original spot, so a pot is the simplest way to keep it under control. Choose a container with drainage holes and place it on a hard surface where roots cannot escape into the ground. Mint tolerates partial shade and appreciates more moisture than Mediterranean herbs. Many varieties are available, including spearmint and peppermint, each with a slightly different scent and use.',
+          'Harvest mint by pinching stems regularly, which helps keep growth leafy and branching. If the plant becomes tall or tired, cut it back by about a third and give it time to regrow. Do not let a pot stand permanently in water, even though mint likes moisture. In winter, growth may slow or die back depending on climate; reduce watering and wait for new shoots in spring. Replace or divide a root-bound plant when roots fill the container and water runs through too quickly.',
+        ],
+      },
+      {
+        heading: '9. Give woody herbs leaner conditions',
+        paragraphs: [
+          'Thyme, oregano, rosemary, and sage evolved in sunny conditions and generally prefer well-drained soil. In pots, use a free-draining mix and ensure water can escape freely. Let the top layer dry somewhat between waterings, while avoiding prolonged drought for young plants. Overwatering is a more common problem than underfeeding for established Mediterranean herbs. A terracotta pot can help the mix dry, but it also dries faster in summer and may need more frequent checks.',
+          'Prune lightly after flowering or harvest, shaping the plant without cutting deep into old bare wood unless you know the variety will reshoot. Regular small harvests help prevent leggy growth. Rosemary can become a sizeable shrub and may not survive hard winters outdoors in colder US zones or exposed UK locations. Grow it in a pot that can be moved to shelter, or choose a locally hardy variety. Thyme and oregano can spread low across a bed, making useful edging plants for sunny areas.',
+        ],
+      },
+      {
+        heading: '10. Water by checking the soil, not the calendar',
+        paragraphs: [
+          'There is no single watering schedule that suits every herb, pot, and climate. Push a finger into the mix and check below the surface. Water leafy herbs when the upper layer begins to dry, and allow drought-tolerant woody herbs to dry more between drinks. When you do water, soak the root ball thoroughly until excess drains from the bottom. Frequent tiny splashes encourage shallow roots and can leave the centre of a pot dry.',
+          'Containers dry quickly in wind and hot weather, especially on an exposed balcony. Check small pots daily during a heatwave and group them in a sheltered spot if they are drying too fast. Empty standing water from saucers after the pot has drained. If a plant wilts in midday heat but recovers in the evening, it may be heat-stressed rather than permanently thirsty; check the soil before watering again. Mulch larger outdoor containers lightly, keeping material away from the stems.',
+        ],
+      },
+      {
+        heading: '11. Feed gently and prune for fresh growth',
+        paragraphs: [
+          'Most herbs do not need heavy feeding. Too much nitrogen can produce fast, soft growth with weaker flavour and less resilience. A fresh potting mix may supply enough nutrition early in the season; follow its label for how long it feeds. If a container herb grows slowly despite suitable light, temperature, and watering, use a balanced liquid feed at the diluted rate on the product label. Avoid mixing several feeds or adding extra because the plant looks tired.',
+          'Pruning can be as simple as harvesting the tips you need. Cut just above a leaf pair on basil and other branching herbs to encourage new shoots. Remove dead or damaged leaves, and trim flowering stems if your goal is leafy growth. Do not remove more than about a third of a small plant in one go; it needs enough leaves to keep growing. If a plant is woody and sparse, take a few cuttings or replace it rather than trying to force recovery with hard pruning and extra feed.',
+        ],
+      },
+      {
+        heading: '12. Harvest, store, and preserve the flavour',
+        paragraphs: [
+          'Pick leaves after the morning dew has dried but before the heat of the day, when possible. Use clean scissors and take a little from several stems instead of stripping one branch. Wash herbs only when needed, then dry them gently. Soft herbs such as basil, parsley, and coriander are often best fresh; store stems upright in a little water or wrap them loosely in a damp towel in the refrigerator. Basil can darken in very cold storage, so a cool counter may suit it better for short periods.',
+          'Woody herbs such as thyme, rosemary, and oregano can be dried by hanging small bundles in a dry, airy place away from direct sun, or by using a low-temperature dehydrator. Once crisp, strip leaves into a clean airtight jar and label the date. Freezing chopped herbs in small portions can preserve flavour for cooked dishes. Never store herbs in oil at room temperature because of food-safety risks; use reputable tested preservation guidance and refrigerate or freeze preparations as instructed.',
+        ],
+      },
+      {
+        heading: '13. Deal with pests and leaf problems calmly',
+        paragraphs: [
+          'Inspect new growth and leaf undersides every week. Aphids may gather on soft tips, while spider mites can thrive in hot, dry indoor air. A gentle rinse can remove a small aphid population outdoors; repeat checks and use a mild, label-approved treatment only when necessary. Improve airflow and avoid keeping foliage constantly wet. Before treating edible herbs, make sure the product is approved for that use and follow its harvest interval and safety directions.',
+          'Yellow leaves can result from overwatering, poor drainage, cold, or natural ageing, not only a lack of nutrients. A white powdery coating may indicate mildew, especially where air is still and foliage is crowded. Remove badly affected leaves, improve spacing, and water at the soil rather than onto the plant. If symptoms spread, take a clear photo and ask a local extension service or gardening organisation for identification. Avoid eating leaves that are visibly diseased or contaminated by an unknown spray.',
+        ],
+      },
+      {
+        heading: '14. Keep herbs going through US and UK seasons',
+        paragraphs: [
+          'The growing calendar depends on local frost and heat. In the US, a USDA hardiness zone can help determine whether perennial rosemary, thyme, and chives may survive winter outside, but it does not set the spring sowing date. Use local frost information for basil and other tender herbs. In the UK, coastal and southern gardens may stay mild longer than inland or northern sites. A sheltered wall and a movable container can make a meaningful difference.',
+          'Before cold weather, bring tender potted herbs indoors if you have a bright, cool windowsill, and inspect them for pests first. Do not expect a large outdoor basil plant to thrive through a dim central-heated winter room; it may be better to sow a new plant next spring. Hardy perennials can remain outdoors in suitable soil, though pots may need insulation or shelter from prolonged wet. Reduce winter watering as growth slows, but do not let evergreen herbs dry out completely.',
+        ],
+      },
+      {
+        heading: '15. Propagate easy herbs for more plants',
+        paragraphs: [
+          'Many herbs can be multiplied without much equipment. Chives can be divided into rooted clumps, mint can be split or rooted from a healthy cutting, and basil often roots readily in a glass of clean water. Take cuttings from healthy, non-flowering growth, remove lower leaves, and place the stem in water or a moist propagation mix according to the plant. Keep cuttings warm and in bright indirect light while roots form.',
+          'Once a cutting has a good root system, pot it into fresh mix and water gently. Avoid moving a newly rooted plant into harsh midday sun immediately. Label the variety and date so you can tell which plants are doing well. Not every supermarket herb or named cultivar will root equally well, and some patented varieties should not be propagated for sale. For a home garden, simple division and cuttings can be a rewarding way to replace tired plants and share extra herbs responsibly.',
+        ],
+      },
+      {
+        heading: 'A simple herb-garden plan to get started',
+        paragraphs: [
+          'Choose three herbs: one leafy favourite, one hardy perennial, and one plant with a different flavour or use. For example, grow basil in a warm-season pot, chives in a sunny window box, and mint in its own container. Put them where you can see and reach them. Use pots with drainage, label each one, and check moisture while you make coffee or prepare dinner.',
+          'After a month, notice what is thriving and adjust one thing at a time. Move a plant if light is poor, increase the pot size if roots fill it, or change watering if soil stays wet. A herb garden should make cooking easier, not become another source of pressure. Begin with a few useful plants, harvest them regularly, and expand only when you know what you enjoy growing.',
+        ],
+      },
+    ],
+  },
+  'Small spaces': {
+    title: 'A tiny balcony, a surprisingly big harvest',
+    category: 'Small spaces',
+    readTime: '12 min read',
+    image:
+      'https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=1600&q=90',
+    imageAlt: 'A lush small garden with vegetables and flowers in containers',
+    secondaryImage:
+      'https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=1400&q=85',
+    secondaryImageAlt: 'Edible plants growing together in containers on a small patio',
+    tertiaryImage:
+      'https://images.unsplash.com/photo-1592150621744-aca64f48394a?auto=format&fit=crop&w=1400&q=85',
+    tertiaryImageAlt: 'A compact balcony garden filled with leafy container plants',
+    intro:
+      'A balcony, doorstep, courtyard, or sunny windowsill can grow much more than you might expect. The secret is to work with the space you have: check its light and wind, choose suitable containers, and grow a few productive plants rather than trying to fit a whole allotment into one corner. Salad leaves, herbs, compact tomatoes, peppers, and climbing beans can all thrive in pots when roots have enough room and watering is reliable. This guide helps you plan a small-space garden for US and UK conditions.',
+    sections: [
+      {
+        heading: '1. Measure the space before buying plants',
+        paragraphs: [
+          'Start by looking at the actual growing area. Measure the floor, note the width of doorways, and consider where you need to walk, sit, or hang laundry. Record how many hours of direct sun reach the spot in the morning and afternoon. A balcony can have very different light from the garden below it, and a nearby building may shade it for most of the day. Take photos at a few times so you can compare before arranging pots.',
+          'Check what the surface and structure can safely support. Wet compost and large containers are heavy, and balconies have load limits that should not be guessed. Keep pots away from edges where they could fall, secure tall supports against wind, and follow building rules about planters and water runoff. A small, safe setup is far better than a crowded arrangement that blocks access or risks damage. If structural limits are unclear, ask the property manager before adding weight.',
+        ],
+      },
+      {
+        heading: '2. Understand sun, shade, and reflected heat',
+        paragraphs: [
+          'Most fruiting crops, including tomatoes and peppers, need several hours of direct sun to produce well. Leafy greens and many herbs can tolerate less, especially in warm weather. Observe the spot through a full day rather than relying on its direction alone. A north-facing UK balcony may get little direct sun, while a sheltered US courtyard can be bright despite surrounding walls. Choose crops to fit the light rather than trying to force a sun-loving plant into shade.',
+          'Walls and paving can reflect and hold heat. That can help tender crops in a cool climate, but it can also make pots dry rapidly or scorch leaves in a hot US summer. A light shade cloth during the hottest part of the day may protect delicate greens. In windy exposed locations, wind can dehydrate plants even when temperatures are moderate. A permeable screen or grouping pots can soften the gusts, but leave enough air movement to prevent damp, stagnant conditions.',
+        ],
+      },
+      {
+        heading: '3. Choose containers with enough root room',
+        paragraphs: [
+          'A container needs drainage holes and enough volume for the mature plant. Small pots look tidy but heat up and dry out quickly, forcing frequent watering and limiting harvest. Use a generous pot for tomatoes, peppers, and larger crops; follow the variety’s guidance and consider a container of at least five gallons for one full-size tomato. Salad leaves, radishes, and compact herbs can grow in shallower boxes, though deeper soil usually buffers moisture better.',
+          'Containers can be plastic, fabric, glazed ceramic, or terracotta, and each behaves differently. Terracotta breathes but dries quickly; plastic holds moisture longer and is lighter; fabric pots provide airflow but may dry fast in wind. Whatever you choose, make sure the base drains freely and that the filled pot can be moved or safely left in place. Place saucers only where you can empty excess water. A tray that stays full can drown roots and attract mosquitoes in warm climates.',
+        ],
+      },
+      {
+        heading: '4. Use fresh potting mix, not garden soil',
+        paragraphs: [
+          'Garden soil is often too dense for a container. It can compact, drain poorly, and become heavy when wet. Use a quality potting mix designed for containers, ideally one that holds moisture while still allowing excess water to escape. Fresh mix gives roots a good start and may contain some initial nutrients; check the label. Reusing old mix without refreshing it can leave plants short of nutrients or carry disease and insect pests from a previous crop.',
+          'Fill containers close to the top but leave a small watering lip so water does not spill over the sides. Moisten dry mix before planting because bone-dry potting media can repel water. Do not compress it hard around roots; settle it with a gentle watering. Mulch the surface of larger pots with a thin layer of clean organic material once plants are established. Keep mulch away from stems, and avoid adding stones to the bottom because they do not improve drainage.',
+        ],
+      },
+      {
+        heading: '5. Plan a small, varied harvest',
+        paragraphs: [
+          'A useful small garden combines fast crops with longer-season plants. Salad leaves and radishes can be harvested quickly, while tomatoes and peppers occupy a pot for much of the warm season. Herbs provide frequent small harvests and fit well around the edges of a balcony. Choose compact or patio varieties when available, but read the plant’s mature height and root needs rather than relying only on the word “dwarf.” A compact plant can still need a surprisingly large container.',
+          'Think about how much you will eat. One or two tomato plants may be more satisfying than six plants that crowd each other. Sow salad leaves in small batches so you can harvest fresh leaves over time instead of having everything ready at once. Keep plants with similar water needs together: thirsty greens should not share a pot with drought-tolerant rosemary. Mixing compatible plants can be attractive, but each still needs enough room, light, and airflow to grow well.',
+        ],
+      },
+      {
+        heading: '6. Grow tomatoes and peppers in sunny pots',
+        paragraphs: [
+          'Compact tomatoes, cherry tomatoes, and patio varieties are well suited to containers when they receive plenty of sun. Give each plant its own sturdy pot and support, and place the support before roots fill the container. In the US, use local last-frost guidance to time planting; in the UK, wait until nights are reliably mild and frost risk has passed. A balcony wall can provide shelter, but ensure air can move around leaves and that the plant will not shade everything else.',
+          'Peppers also appreciate warmth and a generous pot. Start with a young plant if your season is short, and protect it from cold wind. Keep both crops evenly watered, especially as fruit begins to swell. Containers can dry in a few hours during extreme heat, so check them daily. If a plant becomes top-heavy, secure its support and position it out of strong gusts. Harvest ripe fruit regularly, and remove damaged leaves rather than letting them pile up on the mix.',
+        ],
+      },
+      {
+        heading: '7. Make room for leaves, roots, and herbs',
+        paragraphs: [
+          'Leaf crops are among the easiest choices for limited space. Loose-leaf lettuce, spinach, arugula, and Asian greens can be harvested a few leaves at a time, leaving the centre to keep growing. Sow small amounts every couple of weeks during suitable weather. Many greens prefer cool conditions and may bolt or taste stronger in summer heat, so use partial shade and sow again when temperatures moderate. A deeper window box or trough gives roots more stable moisture than a tiny pot.',
+          'Radishes and small varieties of carrots can grow in containers with enough depth and loose mix. Follow spacing directions and thin seedlings so roots have room to form. Herbs such as basil, parsley, chives, and mint are useful in a small garden, but mint should have its own pot. Thyme and rosemary prefer drier conditions than basil and parsley, so keep them separate. Put frequently used herbs near the kitchen door where you can harvest a handful while cooking.',
+        ],
+      },
+      {
+        heading: '8. Use vertical space safely',
+        paragraphs: [
+          'Vertical growing can add capacity without covering every inch of floor. A sturdy trellis can support climbing beans, peas, cucumbers, or small squash if the container below is large enough and the structure is securely fixed. Choose lightweight materials and account for wind: a tall trellis can act like a sail. Do not attach a heavy planter or support to a railing unless the fixing is designed for it. Keep climbing stems away from neighbours and shared walkways.',
+          'Wall pockets and hanging baskets dry faster than floor pots, so choose plants that suit the exposure and make watering easy. Avoid placing water-heavy containers overhead where a leak could damage property or create a hazard. A narrow shelf can hold lightweight pots, but secure it properly and keep the heaviest containers low. Vertical structures can shade crops behind them, so place tall plants at the north side of the arrangement in the northern hemisphere when possible, while still adapting to the light on your actual balcony.',
+        ],
+      },
+      {
+        heading: '9. Time sowing for your local season',
+        paragraphs: [
+          'In the US, local frost dates help time tender vegetables, while USDA hardiness zones help estimate winter survival for perennials. They are different tools. A balcony can be warmer than nearby ground, but it can also expose roots to more cold because containers chill from all sides. Use local extension guidance and seed packets, and be ready to protect tender plants if an unexpected cold night is forecast.',
+          'In the UK, timing varies between sheltered southern locations, exposed northern sites, and coastal gardens. Sow or plant according to the variety instructions and current conditions rather than treating the country as one climate. A protected balcony may warm earlier, but the wind can still chill seedlings. Start a few seeds indoors if you have bright light, harden them off before moving them out, and keep a light cover available for sudden cold. Small sequential sowings help spread harvests.',
+        ],
+      },
+      {
+        heading: '10. Make watering easy enough to keep up',
+        paragraphs: [
+          'Regular watering is the biggest small-space gardening task. Pots hold a limited reservoir, and sun and wind can dry them quickly. Check moisture by touching the mix rather than guessing from the surface. Water slowly until it drains from the bottom, then check again during warm or windy weather. A larger pot, quality mix, grouping containers, and a surface mulch all help reduce how often watering is needed.',
+          'If you travel or have many containers, consider a simple drip system or self-watering planter, but test it before relying on it. Emitters can clog and reservoirs can empty sooner than expected. A trusted neighbour can help, especially during heatwaves. Avoid keeping saucers full for days, since permanently waterlogged roots are as damaging as drought. If leaves wilt at midday, check the soil before adding more water; intense heat can cause temporary wilting even when the root zone is moist.',
+        ],
+      },
+      {
+        heading: '11. Feed crops in containers carefully',
+        paragraphs: [
+          'Plants in containers cannot draw nutrients from surrounding ground, and repeated watering can wash some nutrients out. A fresh potting mix may contain a starter feed, so follow its instructions before adding more. Fruiting plants such as tomatoes and peppers may benefit from a suitable fertiliser once flowers or fruit appear. Leaf crops and herbs often need less. Use the product label, avoid direct contact with stems, and water after applying granular feed when required.',
+          'More fertiliser does not guarantee more produce. Excess nitrogen can make a tomato lush and leafy with fewer fruits, while concentrated feed can burn roots. If a plant is pale or slow, first check light, water, drainage, temperature, and whether roots have filled the pot. Make one measured change at a time and observe the result. Keep fertilisers in their original labelled containers, away from children and pets, and never apply a product to edible plants unless its label says it is suitable.',
+        ],
+      },
+      {
+        heading: '12. Protect pollination and manage pests',
+        paragraphs: [
+          'Balconies can be excellent places to observe insects. Small flowers such as calendula, alyssum, and herbs allowed to bloom can provide nectar and pollen, while a shallow clean water source may help wildlife if it is safe and regularly refreshed. Tomato flowers usually self-pollinate, but gentle movement or pollinator visits can help. In a sheltered greenhouse-like balcony, a light shake of flowering stems can move pollen on a dry day.',
+          'Inspect leaves and stems weekly for aphids, caterpillars, spider mites, and signs of disease. Remove a few pests by hand or rinse them off before considering treatment. Good spacing, clean tools, and watering at the soil level help prevent problems. Be especially cautious with pesticide around pollinators, neighbours, and edible crops; only use a product labelled for the specific plant and pest, and observe any harvest interval. A few leaf holes are often a tolerable part of sharing a garden with wildlife.',
+        ],
+      },
+      {
+        heading: '13. Keep small-space crops healthy and accessible',
+        paragraphs: [
+          'Arrange pots so you can reach every plant without leaning over a railing or stepping onto unstable furniture. Put frequently harvested herbs and salad leaves near the front, and taller crops where they will not block light. Keep a small hand trowel, snips, and watering can together in a dry storage box. A lightweight pot can still become awkward when full of wet mix, so decide its final position before planting.',
+          'Accessibility matters: raised planters, vertical shelves at a comfortable height, and lightweight containers can make gardening easier for people with limited mobility. Leave a clear path and avoid trailing hoses across doorways. If reaching overhead is difficult, grow compact crops at waist height rather than using hanging baskets. A small garden should be designed around the gardener as much as the plants. Use a stable seat, take breaks during hot weather, and keep tools clean and stored safely.',
+        ],
+      },
+      {
+        heading: '14. Harvest and refresh containers through the year',
+        paragraphs: [
+          'Harvest leaves and herbs little and often, taking enough to use while leaving the plant able to regrow. Pick tomatoes and peppers when ripe and remove damaged fruit promptly. Fast crops can be replanted after harvest, giving a single trough more than one job over a season. Replace tired or diseased plants rather than keeping them simply because there is an empty-looking pot. Rotate crop families between containers where practical, and refresh old mix with new potting material or compost according to local guidance.',
+          'At the end of the season, remove spent plants, clean pots, and store supports. Tender herbs and fruiting plants may be brought indoors only if there is adequate light and warmth. Hardy herbs can remain outside if their variety suits your winter climate, though roots in pots are more exposed to freezing than roots in the ground. Group containers in a sheltered place and raise them slightly so drainage holes stay clear. Make a short note about what grew well before planning next year.',
+        ],
+      },
+      {
+        heading: '15. Troubleshoot the most common container problems',
+        paragraphs: [
+          'If plants wilt repeatedly, first check whether the mix is dry throughout or simply hot at the surface. A small pot may need replacing with a larger one. If soil stays wet for days and leaves yellow, confirm that drainage holes are open and reduce watering. Leggy plants usually need more light or less crowding, while pale growth can follow poor roots, cold, or depleted mix. Diagnose the conditions before buying a fertiliser or spray.',
+          'Blossom-end rot on tomatoes is commonly associated with inconsistent water movement through the plant, not a quick-fix calcium shortage. Keep moisture more even and avoid damaging roots. Powdery mildew can spread where airflow is poor, so space plants and remove badly affected leaves. If you cannot identify a problem, take a clear photo of the whole plant and the affected area, then ask a local horticulture service. Local climate and pests vary, so regional advice is often more useful than a generic treatment.',
+        ],
+      },
+      {
+        heading: 'A simple starter setup for a small balcony',
+        paragraphs: [
+          'Begin with three containers: one large pot for a compact tomato, one trough for cut-and-come-again salad leaves, and one medium pot for herbs you use often. Put the tomato in the sunniest safe position, keep the salad where it gets morning sun and some afternoon shade in hot weather, and group herbs according to their watering needs. Use fresh potting mix, label varieties, and keep a watering can close by.',
+          'After a few weeks, assess what you actually harvest. If the salad disappears quickly, sow more. If the tomato struggles in wind, add a safe screen or choose a more sheltered spot. If a herb is rarely used, replace it with one you cook with. This small experiment will teach you far more than filling every available corner on day one. Expand only when the first containers feel manageable and you have learned the watering rhythm of your space.',
+        ],
+      },
+      {
+        heading: 'A final word: grow upward, but keep it simple',
+        paragraphs: [
+          'A productive small garden is not measured by the number of pots or the size of the harvest. A few leaves picked for lunch, a handful of herbs, or a ripe tomato from a balcony can be a meaningful result. Start with the light and structure you have, choose varieties suited to your climate, and make watering straightforward.',
+          'There will be experiments that do not work: a pot may dry too quickly, a crop may be shaded, or a windy week may damage a stem. Treat those outcomes as useful information. Adjust the container size, timing, or position next time, and keep the plants you enjoy most. With a little observation, even a small patch can become a dependable, changing garden.',
+        ],
+      },
+    ],
+  },
 }
